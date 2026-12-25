@@ -111,4 +111,4 @@ tests/               envelope, ingest (moto), projections/as-of, dashboard — 1
 .github/workflows/ci.yml  the same make targets on every push; dashboard uploaded as artifact
 ```
 
-All sample data is synthetic. MIT license.
+All sample data is synthetic. [PolyForm Noncommercial 1.0.0](LICENSE) license. Free to use, change and share for noncommercial purposes; commercial use needs separate permission from the author.
